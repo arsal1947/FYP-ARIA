@@ -1,0 +1,8 @@
+neonize
+python-dotenv
+word2number
+groq
+sounddevice
+numpy
+edge-tts
+pygame-ce
