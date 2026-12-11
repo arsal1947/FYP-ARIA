@@ -1,0 +1,5 @@
+->Take A Book
+->Read it
+->Highlight the points
+->Make a Summary
+->Close the book
